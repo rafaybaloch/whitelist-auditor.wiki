@@ -3,7 +3,9 @@
 To help Captive Portal vendors and Firewall/DPI administrators, we have written a tool which will audit the whitelist for the following:
 
 i)	The tool will check if the domain is part of a CDN network, this will be done by querying the Canonical Name Record (up to two levels) and will match if it points to a CDN network.
+
 ii)	The tool also performs a reverse DNS lookup to check if an IP address is part of a CDN network.
+
 iii)	The tool will check for poorly configured regular expressions that might lead to bypasses. 
 
 # Instructions
